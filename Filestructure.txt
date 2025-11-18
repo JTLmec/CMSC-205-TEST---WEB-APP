@@ -1,0 +1,9 @@
+<!--
+File Structure:
+/
+|-- index.html
+|-- app.js
+|-- styles.css
+|-- service-worker.js
+|-- manifest.json
+-->

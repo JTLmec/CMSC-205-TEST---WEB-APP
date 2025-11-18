@@ -1,0 +1,29 @@
+<!-- =========================== -->
+<!-- ======== index.html ======== -->
+<!-- =========================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>School Web App</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+    <header>
+        <h1>School Web App</h1>
+        <p>Lessons & Assignments — Offline First</p>
+    </header>
+
+    <section id="lessons"></section>
+
+    <section id="assignment-form">
+        <h2>New Assignment</h2>
+        <textarea id="assignment-input" placeholder="Write assignment..."></textarea>
+        <button onclick="saveAssignment()">Save</button>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
